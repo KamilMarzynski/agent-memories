@@ -1,6 +1,6 @@
 export interface Embedder {
 	embed(text: string): Promise<Float32Array>;
-	getDimensions?(): number;
+	getDimensions?(): number | undefined;
 }
 
 export interface Store {
