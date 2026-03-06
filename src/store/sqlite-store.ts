@@ -223,8 +223,8 @@ export class SqliteStore implements Store {
 		if (!this.db) throw new Error("Store not initialized");
 
 		const tx = this.db.transaction(() => {
-			this.db!.prepare("DELETE FROM memories WHERE id = ?").run(id);
-			this.db!.prepare("DELETE FROM memories_vec WHERE id = ?").run(id);
+			this.db?.prepare("DELETE FROM memories WHERE id = ?").run(id);
+			this.db?.prepare("DELETE FROM memories_vec WHERE id = ?").run(id);
 		});
 		tx();
 	}

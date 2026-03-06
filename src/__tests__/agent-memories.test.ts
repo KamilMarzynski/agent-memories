@@ -202,7 +202,7 @@ describe("AgentMemories", () => {
 		// "shared" should appear once with distance 0.1 (best)
 		const shared = results.find((r) => r.id === "shared");
 		expect(shared).toBeDefined();
-		expect(shared!.distance).toBe(0.1);
+		expect(shared?.distance).toBe(0.1);
 
 		// All unique results present
 		const ids = results.map((r) => r.id);
